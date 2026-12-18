@@ -1,9 +1,12 @@
 name: AutoDoc Deploy Documentation
 
 on:
+  push:
+    branches: [main]
   pull_request:
     types: [closed]
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
