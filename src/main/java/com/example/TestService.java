@@ -170,9 +170,3 @@ Multiplica dos números enteros.
     }
 }
 
-
-
-
-
-
-
