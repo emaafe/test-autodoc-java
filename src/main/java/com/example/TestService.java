@@ -169,3 +169,10 @@ Multiplica dos números enteros.
         return value * factor;
     }
 }
+
+
+
+
+
+
+
