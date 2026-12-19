@@ -118,10 +118,10 @@ Ejecuta una validación interna y retorna un mensaje de confirmación.
     }
 
 
-    /**
-Verifica que el valor interno de prueba sea positivo.
+/**
+     * Verifica que el número 10 sea positivo mediante el método isPositive.
      *
-@throws IllegalStateException si el valor interno no es positivo
+     * @throws IllegalStateException si isPositive(10) retorna false
      */
     private void validate() {
         if (!isPositive(10)) {
