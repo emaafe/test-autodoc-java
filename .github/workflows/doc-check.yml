@@ -12,3 +12,4 @@ jobs:
     uses: emaafe/autodoc/.github/workflows/autodoc.yml@main
     secrets:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
