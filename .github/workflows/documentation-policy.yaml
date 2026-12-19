@@ -1,0 +1,4 @@
+documentation:
+  formats:
+    pdf: true
+    html: true
