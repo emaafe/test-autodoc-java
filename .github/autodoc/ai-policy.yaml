@@ -1,0 +1,7 @@
+ai:
+  provider: deepseek
+  
+  providers:
+    deepseek:
+      model: deepseek-flash
+      thinking: false
