@@ -173,7 +173,3 @@ Multiplica dos números enteros.
 
 
 
-
-
-
-
